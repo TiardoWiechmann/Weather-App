@@ -1,0 +1,27 @@
+#container {
+    margin: 0 auto;
+    width: 500px;
+}
+
+h1 {
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+button {
+    width: 50px;
+    align-self: center;
+}
+
+.info-container {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
